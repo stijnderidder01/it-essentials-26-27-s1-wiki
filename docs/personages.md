@@ -1,11 +1,11 @@
 # Personages
 
-De belangrijkste personages uit dit universum.
-
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
+De belangrijkste personages uit Path of Exile 1.
 
 | Naam | Rol | Eerste verschijning | Status |
 |---|---|---|---|
-| VUL AAN | VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN | VUL AAN |
+| Dominus | Hogepriester van de Templars en belangrijke antagonist. | Act 3 | Overleden |
+| Piety | Magiër die onderzoek doet naar thaumaturgie. | Act 1 | Overleden |
+| Kitava | Een machtige god en belangrijke vijand. | Act 5 | Overleden |
+| Sin | Een god die de speler helpt tijdens zijn avontuur. | Act 6 | Levend |
+| Innocence | Een god die verbonden is met de religie van Oriath. | Act 5 | Levend |

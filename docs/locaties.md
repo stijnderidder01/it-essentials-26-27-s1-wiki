@@ -1,17 +1,20 @@
 # Locaties
 
-De plaatsen waar dit universum zich afspeelt.
+## Lioneye's Watch
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
+Lioneye's Watch is een kleine nederzetting aan de
+kust van Wraeclast. Het is een van de eerste veilige
+plaatsen waar de speler andere overlevenden ontmoet.
 
-## VUL AAN
+## Sarn
 
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
+Sarn is een oude stad die verbonden is met de
+geschiedenis van het Eternal Empire. De speler
+ontdekt hier belangrijke gebeurtenissen uit het verleden.
 
-## VUL AAN
+## Oriath
 
-VUL AAN
-
-## VUL AAN
-
-VUL AAN
+Oriath is een eiland dat een belangrijke rol speelt
+in het verhaal. Het is de plaats waar de speler
+oorspronkelijk vandaan komt en waar de Templars
+veel macht hebben.
